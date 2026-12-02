@@ -8,7 +8,7 @@ export const useSelectPoint = (points: MapPoint[]) => {
   const currentPointId = searchParams.get("point");
 
   const currentPoint = useMemo(() => {
-    return points.find((e) => String(e.id) == currentPointId);
+    return points?.find((e) => String(e.id) == currentPointId);
   }, [points, currentPointId]);
 
   const handleClearPoint = useCallback(() => {
