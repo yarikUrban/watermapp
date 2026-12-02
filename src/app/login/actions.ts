@@ -1,13 +1,7 @@
 "use server";
 
-import { signIn } from "../../../auth";
-
-
-
-
+import { signInGoogle } from "../actions/auth";
 
 export async function signInWithGoogle() {
-  await signIn("google", {
-    redirectTo: "/map",
-  });
+  await signInGoogle();
 }

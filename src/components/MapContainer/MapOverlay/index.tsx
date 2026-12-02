@@ -18,7 +18,7 @@ type Props = {
   points: MapPoint[];
   handlePointSelected: (p: MapPoint) => void;
   handleClearPoint: () => void;
-  currentPoint: MapPoint;
+  currentPoint: MapPoint | undefined;
 };
 
 export default function MapOverlay({
@@ -47,7 +47,7 @@ export default function MapOverlay({
   const isExpanded = isPointSelected || (isAddingPoint && !isSelectingLocation);
 
   // One active view per section: point details, add form, or the points list.
-  const sectionContent = isPointSelected ? (
+  const sectionContent = currentPoint ? (
     <div className="pt-0 z">
       <PointDetail handleClear={handleClearPoint} point={currentPoint} />
     </div>
