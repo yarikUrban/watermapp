@@ -350,10 +350,6 @@ export function DistrictSidebar({
                   frequency={area.outages.electricity}
                 />
               </div>
-              <p className="mt-2 text-[10px] leading-4 text-[#89948d]">
-                Даты и конкретные адреса появятся после подключения оперативных
-                источников.
-              </p>
             </section>
 
             <section>
