@@ -373,12 +373,6 @@ export function DistrictSidebar({
                 ))}
               </div>
             </section>
-
-            <p className="rounded-xl bg-[#eef3ee] px-3 py-2.5 text-[10px] leading-4 text-[#718077]">
-              Все показатели сейчас демонстрационные, не являются сведениями
-              служб или рыночной статистикой и должны быть заменены данными из
-              источников.
-            </p>
           </div>
         ) : (
           <div className="rounded-2xl border border-[#e9eee9] bg-white p-4 text-sm text-[#758178]">
