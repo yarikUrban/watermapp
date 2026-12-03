@@ -29,12 +29,12 @@ export default function Navbar() {
   };
 
   return (
-    <header className="map-header fixed z-[200]">
-      <div className="flex h-10 w-full items-center justify-end gap-2 px-2">
+    <header className="map-header  fixed z-[200] ">
+      <div className="flex h-10 items-center justify-end gap-2 px-2">
         <div className="flex  items-center gap-4">
           {user ? (
             <>
-              <span className="max-w-[240px] truncate text-sm text-muted-foreground">
+              <span className="max-w-[120px] truncate text-sm text-muted-foreground">
                 {user.email}
               </span>
               <Button
@@ -61,7 +61,7 @@ export default function Navbar() {
                   "h-8 w-fit gap-2 rounded-full px-3 text-xs font-medium text-[#385b49] hover:bg-white/60",
                 )}
               >
-                <span className="max-w-[240px] truncate text-sm text-muted-foreground">
+                <span className="max-w-[120px] truncate text-sm text-muted-foreground">
                   Войти
                 </span>
                 <LogIn />
@@ -73,8 +73,3 @@ export default function Navbar() {
     </header>
   );
 }
-
-
-
-
-
